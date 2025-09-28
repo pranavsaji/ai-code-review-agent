@@ -1,0 +1,15 @@
+langchain
+langchain-core
+langchain-openai
+openai
+faiss-cpu
+tiktoken
+gradio
+python-dotenv
+GitPython
+PyGithub
+radon
+black
+isort
+flake8
+bandit

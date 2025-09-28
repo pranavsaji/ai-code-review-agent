@@ -1,0 +1,78 @@
+# --- OS junk ----------------------------------------------------
+.DS_Store
+Thumbs.db
+
+# --- Python bytecode / caches -----------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# --- Virtual envs / Python versions ------------------------------
+.venv/
+venv/
+env/
+ENV/
+.pyenv/
+.python-version
+
+# --- Packaging / build artifacts --------------------------------
+build/
+dist/
+develop-eggs/
+.eggs/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# --- Logs & runtime output --------------------------------------
+logs/
+*.log
+
+# --- Test / tooling caches --------------------------------------
+.cache/
+.pytest_cache/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+.pyre/
+.pytype/
+
+# --- Coverage reports --------------------------------------------
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# --- Editors / IDEs ----------------------------------------------
+.vscode/
+.idea/
+*.iml
+
+# --- Notebooks ---------------------------------------------------
+.ipynb_checkpoints/
+
+# --- App-specific temp/artifacts ---------------------------------
+tmp/
+temp/
+.tmp/
+uploads/
+downloads/
+artifacts/
+reports/
+
+# If you want reports committed, delete the 'reports/' ignore above.
+
+# --- Gradio / Streamlit ------------------------------------------
+gradio_cached_examples/
+# Keep .streamlit config, but never commit secrets:
+.streamlit/secrets.toml
+
+# --- Env / secrets -----------------------------------------------
+.env
+.env.*
+*.env
+.gradio
